@@ -13,9 +13,8 @@
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/https://www.linkedin.com/in/felipe-de-moraes-fracasso-511156135/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/https://www.linkedin.com/in/felipefracasso/" height="30" width="40" /></a>
-  <a href="felipefracasso@gmail.com" target="_blank">
-    <img align="center" src="![transferir (1)](https://github.com/FelipeM-F/FelipeM-F/assets/93887208/40629adb-3300-4061-a0f0-040a00d2f933)" alt="Seu Email" height="30" width="40" />
-  </a>
+<a href="felipefracasso@gmail.com" target="_blank">
+<img align="center" src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="Gmail" height="30" width="40" /></a>
 </p>
 
 
