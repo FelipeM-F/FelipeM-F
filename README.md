@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Felipe</h1>
 <h3 align="center">Estou começando minha transição de carreira para área tech.</h3>
 
-**Estou começando minha transição de carreira para a área de tecnologia.**
-
 **Me chamo Felipe, sou formado em Engenharia Química, mas sempre gostei muito da área de programação. Por isso, há alguns anos comecei a estudar para buscar minha transição de carreira. Iniciei uma faculdade de análise de sistemas, onde aprendi a programar.**
 
 **Buscando aprimorar meus conhecimentos, fiz um curso de analista de QA e estou aprendendo sobre testes automatizados para melhorar meus projetos pessoais.**
