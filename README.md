@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Felipe</h1>
-<h3 align="center">Estou começando minha transição de carreira para área tech.</h3>
+<h3 align="center">Apaixonado pela área estou sempre buscando aprimorar meus</h3>
 
-**Me chamo Felipe, sou formado em Engenharia Química, mas sempre gostei muito da área de programação. Por isso, há alguns anos comecei a estudar para buscar minha transição de carreira. Iniciei uma faculdade de análise de sistemas, onde aprendi a programar.**
+**Me chamo Felipe, sou formado em Engenharia Química, mas sempre gostei muito da área de programação. Por isso, há alguns anos comecei a estudar para buscar minha transição de carreira. Iniciei uma faculdade de análise de sistemas, onde aprendi a programar em Java e Javascript e desenvolvi programas utilizando Ionic, React Native e NodeJS**
 
-**Buscando aprimorar meus conhecimentos, fiz um curso de analista de QA e estou aprendendo sobre testes automatizados para melhorar meus projetos pessoais.**
+**Buscando aprimorar meus conhecimentos, fiz um curso de analista de QA e estou aprendendo sobre testes automatizados para melhorar meus projetos pessoais, após os cursos realizei alguns projetos de criação de modelos de testes manuais e automatizados utilizando principalmente Cypress e Postman.**
 
 **Hoje, considero que possuo um bom conhecimento em testes funcionais, criação de casos de testes, JAVA, JavaScript e Node. Além disso, tenho um conhecimento básico em C#, adquirido durante um curso de programação de jogos utilizando Unity. Essa é uma atividade que pretendo explorar mais no futuro.**
 
